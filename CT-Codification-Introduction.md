@@ -7,7 +7,7 @@ In Poland we have round 100 freight Railway Undertakings **(RU)** with active li
 ## Poland - Current Status
 
 Rules for loading units which encroach loading gauge are set in the national IM's <br>
-**Ir-10** ["Instructions on the carriage of exceptional consignments on 1435 mm track"](https://www.plk-sa.pl/files/public/user_upload/pdf/Akty_prawne_i_przepisy/Instrukcje/Wydruk/Ir/Ir-10_instrukcja_o_przewozie_przesylek_nadzwyczajnych_po_torze_1435_mm.pdf "Ir-10 Instruction") **(Ir-10 Instruction)**.
+**Ir-10** ["Instructions on the carriage of exceptional consignments on 1435 mm track"](https://www.plk-sa.pl/nasze-otoczenie/akty-prawne-i-przepisy/instrukcje-pkp-polskich-linii-kolejowych-sa/ruch-i-przewozy-kolejowe/) **(Ir-10 Instruction)**.
 
 My experience is that RUs and terminal operators as well as shippers need clear statement what is allowed and what is not allowed. More information is needed for these three elements of the rail transport :
 
